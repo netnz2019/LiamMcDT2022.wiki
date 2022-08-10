@@ -1,4 +1,4 @@
-### Log #1: 05 - 11 August  
+### 05 - 11 August  
 # Stakeholder Meeting  
 I began the week with a stakeholder meeting reviewing my plans for the order list UI. My Stakeholder mentioned they would like a few extra details with each order such as Invoice number + order number, Status (paid/unpaid), Ref, etc. They also mentioned that they would like me to add a login page which I had actually forgotten about. I will start researching how to use canvas in python to do this. They have also asked that I colour code my UI and I change orders from having a dropdown box to opening a new tab.  
 **_ADD IMAGE HERE_**  
