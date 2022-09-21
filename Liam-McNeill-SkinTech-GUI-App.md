@@ -17,6 +17,6 @@ Originally I planned on having several listframes next to each other to make a t
 ![image](https://user-images.githubusercontent.com/107654582/190938352-415a3403-845c-47f0-982d-5e8b204e7338.png)  
   
 ### CSV Reader Bug  
-With this
+When I imported the csv file I used for the product list, it imported a list of lists. As mentioned above, I used this to create a table of values. 
   
 ### Stakeholder Meeting  
