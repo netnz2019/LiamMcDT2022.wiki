@@ -19,8 +19,8 @@ Originally I planned on having several listframes next to each other to make a t
 ### CSV Reader Bug  
 When testing the code above, everything went fine, but when using my data I imported from a csv file, the program wouldn't run. To solve this problem, I switched back to the test list, and printed out the data from the csv file.   
 ![image](https://user-images.githubusercontent.com/107654582/191636993-f9f42442-78da-4668-914f-504726ea6452.png)  
-There were three main problems with the code.  
+There were three main problems with the code.
 1. When I imported the csv file, it imported a list of lists. This was bad as the code was written in a way that only worked with a list of tuples. This was solved pretty easily by just editing the 'Data' variable to convert each list inside the main list into tuples.  
-2. The first value of the first tuple had a  weird symbol in front of it
+2. The first value of the first tuple had a weird symbol in front of it 'ï»¿'. This didn't break the code in any way, just didn't look nice. 
   
 ### Stakeholder Meeting  
