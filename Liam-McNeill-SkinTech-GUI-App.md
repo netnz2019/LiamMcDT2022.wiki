@@ -21,6 +21,7 @@ When testing the code above, everything went fine, but when using my data I impo
 ![image](https://user-images.githubusercontent.com/107654582/191636993-f9f42442-78da-4668-914f-504726ea6452.png)  
 There were three main problems with the code.
 1. When I imported the csv file, it imported a list of lists. This was bad as the code was written in a way that only worked with a list of tuples. This was solved pretty easily by just editing the 'Data' variable to convert each list inside the main list into tuples.  
-2. The first value of the first tuple had a weird symbol in front of it 'ï»¿'. This didn't break the code in any way, just didn't look nice. 
+2. The first value of the first tuple had a weird symbol in front of it 'ï»¿'. This didn't break the code in any way, just didn't look nice. This happened due to the way I downloaded the csv file. This was pretty easy to solve as I just redownloaded the csv file but without BOM at the end of the file.
+3. The last thing to do was to delete the last column in the csv file. The product list file I was given by my stakeholder had a quantity column that was left empty. This just meant there was an empty column at the end of each row. To fix this I just went into the csv file and deleted the column.
   
 ### Stakeholder Meeting  
