@@ -34,5 +34,8 @@ In this weeks stakeholder meeting,
   
 ## 14 - 20 October  
 ### Add order function  
+This week I added an 'add' function that will add orders to the order list. The use of this function is quite simple, it simply there so that the user can add orders to a list of orders. The way this works is by adding a bunch of widgets down at the bottom of the screen for each individual piece of information required that is then stored in its own variable. Each variable is then added to a tuple which is then added to the list of tuples the 'table()' function reads from. To update the table, the 'table()' function is recalled at the end of the 'add()' function.  
+**_ADD IMAGE HERE_**  
   
-### Scrollbar Bug Fix  
+### Order List Bug Fix  
+When trying to add the tuple to the list of tuples the 'table()' function reads from, there was a bug where the tuple was actually a list. The way I had it working was that initially I'd create a list called 'order' that values would then be entered into using '.append()' then, the list would be converted into a tuple from there. The reason I started off with a list instead of a tuple was that '.append()' didn't work with tuples, so I though I could try get around it by doing this. Initially I thought I'd use the same conversion technique I used for the csv file but I found out it didn't and instead made it so the program couldn't read it at all. After a bit of research I tried a few different techniques all leading me back to first square where the order would be a list instead of a tuple. 
